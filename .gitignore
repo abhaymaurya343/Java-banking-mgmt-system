@@ -1,0 +1,14 @@
+# Compiled Java bytecode
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
